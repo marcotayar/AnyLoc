@@ -1,0 +1,2 @@
+jupyter-tensorboard @ git+https://github.com/cliffwoolley/jupyter_tensorboard.git@ffa7e26138b82549453306e06b535a9ac36db17a
+nvidia-pyindex==1.0.9
